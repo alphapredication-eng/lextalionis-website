@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Lex Talionis — booking inquiries, press, collaborations, and fan messages.">
+  <title>Contact — Lex Talionis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">LEX <span>TALIONIS</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="music.html">Music</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <div class="nav-overlay"></div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="label">Get In Touch</span>
+      <h1><span class="text-gold">Contact</span></h1>
+      <p style="max-width: 560px; margin: 1rem auto 0;">
+        Booking, press inquiries, collaborations, or just to say hello — reach out below.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <span class="label">Reach Out</span>
+          <h2>Let's Connect</h2>
+          <p>
+            Whether you're a promoter looking to book a show, a journalist seeking an interview, or a fellow artist interested in collaboration — we'd love to hear from you.
+          </p>
+          <div class="contact-details">
+            <div class="contact-detail">
+              <div class="contact-icon">@</div>
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:booking@lextalionis.com">booking@lextalionis.com</a>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-icon">P</div>
+              <div>
+                <h4>Press</h4>
+                <a href="mailto:press@lextalionis.com">press@lextalionis.com</a>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-icon">M</div>
+              <div>
+                <h4>Management</h4>
+                <a href="mailto:mgmt@lextalionis.com">mgmt@lextalionis.com</a>
+              </div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-icon">L</div>
+              <div>
+                <h4>Location</h4>
+                <p>Los Angeles, CA — Available Worldwide</p>
+              </div>
+            </div>
+          </div>
+          <div style="margin-top: 2.5rem;">
+            <h4 style="font-family: var(--font-body); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent-gold); margin-bottom: 1rem;">Follow Lex Talionis</h4>
+            <div class="social-links">
+              <a href="#" class="social-link" aria-label="Instagram">IG</a>
+              <a href="#" class="social-link" aria-label="Twitter / X">X</a>
+              <a href="#" class="social-link" aria-label="YouTube">YT</a>
+              <a href="#" class="social-link" aria-label="TikTok">TK</a>
+              <a href="#" class="social-link" aria-label="Spotify">SP</a>
+              <a href="#" class="social-link" aria-label="Facebook">FB</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card reveal">
+          <h3 style="margin-bottom: 0.5rem;">Send a Message</h3>
+          <p style="font-size: 0.9rem; margin-bottom: 1.5rem;">Fill out the form below and we'll respond within 48 hours.</p>
+
+          <div id="form-message" class="form-message" role="alert"></div>
+
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <select id="subject" name="subject" required>
+                <option value="" disabled selected>Select a topic</option>
+                <option value="booking">Booking / Live Performance</option>
+                <option value="press">Press / Media Inquiry</option>
+                <option value="collaboration">Collaboration</option>
+                <option value="licensing">Licensing / Sync</option>
+                <option value="fan">Fan Message</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" placeholder="Tell us what's on your mind..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section music-showcase">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="label">FAQ</span>
+        <h2>Common Inquiries</h2>
+      </div>
+      <div class="featured-grid reveal">
+        <div class="card">
+          <div class="card-body" style="padding: 2rem;">
+            <h3 style="margin-bottom: 0.75rem; font-size: 1.1rem;">Booking</h3>
+            <p>For live performance bookings, please use the contact form with "Booking" as the subject. Include event date, venue, and expected audience size.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body" style="padding: 2rem;">
+            <h3 style="margin-bottom: 0.75rem; font-size: 1.1rem;">Press & Media</h3>
+            <p>Press kits, high-resolution photos, and interview requests are handled through press@lextalionis.com. Response time is typically 24–48 hours.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body" style="padding: 2rem;">
+            <h3 style="margin-bottom: 0.75rem; font-size: 1.1rem;">Licensing</h3>
+            <p>For sync licensing, film, TV, and commercial usage inquiries, select "Licensing / Sync" in the contact form for priority handling.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">LEX <span>TALIONIS</span></a>
+          <p>Dark cinematic music for those who seek justice in sound. Official website of Lex Talionis.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Navigate</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="music.html">Music</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Spotify</a></li>
+            <li><a href="#">YouTube</a></li>
+            <li><a href="contact.html">Booking</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Lex Talionis. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Instagram">IG</a>
+          <a href="#" class="social-link" aria-label="Twitter / X">X</a>
+          <a href="#" class="social-link" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
